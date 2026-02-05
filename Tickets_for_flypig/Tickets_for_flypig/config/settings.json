@@ -1,0 +1,12 @@
+{
+  "keyword": "镇江",
+  "file_path": "",
+  "scroll_count": 1,
+  "screenshot_count": 1,
+  "api_key": "",
+  "api_url": "https://api.deepseek.com/v1/chat/completions",
+  "enable_llm": true,
+  "headless": false,
+  "max_urls": 1000,
+  "batch_size": 10
+}
